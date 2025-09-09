@@ -1,16 +1,18 @@
-## Hi there 👋
+## Salut 👋
+Este é meu perfil no github, seja bem vindo.
 
-<!--
-**VictorMontSilva/VictorMontSilva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aqui você encontra meus trabalhos e projetos que realizei ao longo da minha trajetória. 
 
-Here are some ideas to get you started:
+## 🚀 Sobre Mim
+Trabalho como Ops Intern pela Lastro, estudo ciência da computação pela UAM, atuo como pesquisador em um grupo de pesquisa, e gosto de codar e realizar projetos por fora.
+🌱 Estou aprendendo e explorando novas tecnologias, com foco em front-end, desenvolvimento WEB e desenvolvimento full-stack, além de DevOps
+👥 Estou aberto a projetos colaborativos e oportunidades.
+💬 Possuo interesse em tecnologias e assuntos diversos.
+📫 É possível me encontrar pelo Linkedin e meu currículo Lattes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologias e Ferramentas
+Java ☕
+Python 🐍
+GitHub 💻
+HTML 🖥️
+CSS 🖌️
