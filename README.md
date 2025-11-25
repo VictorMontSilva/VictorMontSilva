@@ -11,7 +11,6 @@ Trabalho como Ops Intern pela Lastro, estudo ciência da computação pela UAM, 
 📫 É possível me encontrar pelo Linkedin e meu currículo Lattes.
 
 ## 🛠️ Tecnologias e Ferramentas
-Java ☕
 Python 🐍
 GitHub 💻
 HTML 🖥️
