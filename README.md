@@ -12,6 +12,6 @@ Trabalho como Ops Intern pela Lastro, estudo ciência da computação pela UAM, 
 
 ## 🛠️ Tecnologias e Ferramentas
 Python 🐍
-GitHub 💻
+Git/GitHub 💻
 HTML 🖥️
 CSS 🖌️
